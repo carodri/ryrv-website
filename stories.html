@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stories — RYRV</title>
+<meta name="description" content="Stories from the RYRV community — veterans, families, and members on what the road has given them.">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .story-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; }
+  .story-card {
+    background: var(--white);
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid rgba(0,0,0,0.07);
+    display: flex;
+    flex-direction: column;
+  }
+  .story-band {
+    height: 8px;
+    background: linear-gradient(90deg, var(--olive), var(--blaze));
+  }
+  .story-body { padding: 1.8rem; flex: 1; display: flex; flex-direction: column; }
+  .story-title { font-family: var(--font-display); font-size: 1.5rem; letter-spacing: 0.3px; color: var(--asphalt); margin: 0.7rem 0 0.6rem; }
+  .story-excerpt { color: var(--steel-dark); font-size: 0.98rem; flex: 1; }
+  .story-byline { margin-top: 1.2rem; font-size: 0.85rem; color: var(--steel); font-weight: 600; }
+  .featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; }
+  .featured .story-body { padding: 2.6rem; justify-content: center; }
+  @media (max-width: 760px) { .featured { grid-template-columns: 1fr; } }
+  .featured-visual {
+    background: var(--asphalt);
+    background-image: repeating-linear-gradient(120deg, rgba(255,90,31,0.06) 0px, rgba(255,90,31,0.06) 2px, transparent 2px, transparent 30px);
+    min-height: 220px;
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">RYRV <span>Virginia</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="stories.html" class="active">Stories</a></li>
+      <li><a href="donate.html">Donate</a></li>
+      <li><a href="contact.html" class="btn btn-primary" style="padding:0.55rem 1.3rem; border-bottom:none;">Join Us</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="mile-marker on-dark">Voices From the Road</div>
+    <h1>Member Stories</h1>
+    <p>Real accounts from the RYRV community — what brought people to their first run, and what kept them coming back.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="mile-marker">MM 1.0 — Featured</div>
+
+    <div class="story-grid">
+      <article class="story-card featured">
+        <div class="featured-visual"></div>
+        <div class="story-body">
+          <span class="tag blaze">Featured Story</span>
+          <h2 class="story-title">Add your first member story here</h2>
+          <p class="story-excerpt">This spot is reserved for a longer, featured story — a member's full journey from their first Saturday run to where they are now. Replace this placeholder with a real account once you've collected one.</p>
+          <div class="story-byline">— Coming soon</div>
+        </div>
+      </article>
+
+      <article class="story-card">
+        <div class="story-band"></div>
+        <div class="story-body">
+          <span class="tag">Veteran</span>
+          <h3 class="story-title">Story title goes here</h3>
+          <p class="story-excerpt">Short excerpt of a member's story — a sentence or two on what RYRV has meant to them. Swap in a real quote or write-up.</p>
+          <div class="story-byline">— Member name</div>
+        </div>
+      </article>
+
+      <article class="story-card">
+        <div class="story-band"></div>
+        <div class="story-body">
+          <span class="tag">Military Family</span>
+          <h3 class="story-title">Story title goes here</h3>
+          <p class="story-excerpt">Short excerpt of a member's story — a sentence or two on what RYRV has meant to them. Swap in a real quote or write-up.</p>
+          <div class="story-byline">— Member name</div>
+        </div>
+      </article>
+
+      <article class="story-card">
+        <div class="story-band"></div>
+        <div class="story-body">
+          <span class="tag">Active Duty</span>
+          <h3 class="story-title">Story title goes here</h3>
+          <p class="story-excerpt">Short excerpt of a member's story — a sentence or two on what RYRV has meant to them. Swap in a real quote or write-up.</p>
+          <div class="story-byline">— Member name</div>
+        </div>
+      </article>
+    </div>
+
+    <div style="text-align:center; margin-top:3.5rem;">
+      <p style="color:var(--steel-dark); margin-bottom:1.2rem;">Have a story worth sharing? We'd be honored to feature it.</p>
+      <a href="contact.html" class="btn btn-dark">Share Your Story</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <span class="footer-logo">RYRV</span>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="stories.html">Stories</a></li>
+      <li><a href="donate.html">Donate</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="footer-social">
+      <a href="https://instagram.com/YOUR_HANDLE" target="_blank" rel="noopener" aria-label="RYRV on Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2c2.717 0 3.056.01 4.122.06 1.065.05 1.79.217 2.428.465a4.902 4.902 0 0 1 1.772 1.153 4.902 4.902 0 0 1 1.153 1.772c.247.637.415 1.363.465 2.428.05 1.066.06 1.405.06 4.122 0 2.717-.01 3.056-.06 4.122-.05 1.065-.218 1.79-.465 2.428a4.902 4.902 0 0 1-1.153 1.772 4.902 4.902 0 0 1-1.772 1.153c-.637.247-1.363.415-2.428.465-1.066.05-1.405.06-4.122.06-2.717 0-3.056-.01-4.122-.06-1.065-.05-1.79-.218-2.428-.465a4.902 4.902 0 0 1-1.772-1.153 4.902 4.902 0 0 1-1.153-1.772c-.247-.637-.415-1.363-.465-2.428C2.013 15.056 2 14.717 2 12c0-2.717.01-3.056.06-4.122.05-1.065.218-1.79.465-2.428a4.902 4.902 0 0 1 1.153-1.772A4.902 4.902 0 0 1 5.45 2.525c.637-.247 1.363-.415 2.428-.465C8.944 2.013 9.283 2 12 2zm0 1.802c-2.67 0-2.986.01-4.04.059-.976.045-1.505.207-1.858.344-.467.182-.8.399-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.05 1.055-.06 1.37-.06 4.04 0 2.67.01 2.986.06 4.04.045.976.207 1.505.344 1.858.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.05 1.37.06 4.04.06 2.67 0 2.987-.01 4.04-.06.976-.045 1.505-.207 1.858-.344.467-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.05-1.055.06-1.37.06-4.04 0-2.67-.01-2.986-.06-4.04-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 0 0-.748-1.15 3.098 3.098 0 0 0-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.055-.05-1.37-.06-4.04-.06zm0 3.063a5.135 5.135 0 1 1 0 10.27 5.135 5.135 0 0 1 0-10.27zm0 8.468a3.333 3.333 0 1 0 0-6.666 3.333 3.333 0 0 0 0 6.666zm6.538-8.671a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/></svg>
+      </a>
+      <a href="https://facebook.com/YOUR_PAGE" target="_blank" rel="noopener" aria-label="RYRV on Facebook">
+        <svg viewBox="0 0 24 24"><path d="M22 12.06C22 6.505 17.523 2 12 2S2 6.505 2 12.06c0 5.02 3.657 9.184 8.438 9.94v-7.03H7.898v-2.91h2.54V9.845c0-2.507 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562v1.877h2.773l-.443 2.91h-2.33V22c4.78-.756 8.437-4.92 8.437-9.94z"/></svg>
+      </a>
+      <a href="https://strava.com/clubs/YOUR_CLUB" target="_blank" rel="noopener" aria-label="RYRV on Strava">
+        <svg viewBox="0 0 24 24"><path d="M13.5 2 6 15h4l-1.2 7L17 9h-4.2z"/></svg>
+      </a>
+    </div>
+    <span>&copy; 2026 Run Your Race Virginia</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
